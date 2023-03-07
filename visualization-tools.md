@@ -10,3 +10,4 @@
 - [Hava](https://www.hava.io/)
   - [x] The best
   - Limit: No OCI support. Only AWS/Azure/GCP
+- Fugue
