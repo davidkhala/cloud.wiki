@@ -1,0 +1,3 @@
+- [Cloud Skew](https://www.cloudskew.com) is an online diagram & flowchart editor
+  - Limit: drawings canvas only, no integration with actual cloud components
+- 
