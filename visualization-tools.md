@@ -1,3 +1,4 @@
 - [Cloud Skew](https://www.cloudskew.com) is an online diagram & flowchart editor
   - Limit: drawings canvas only, no integration with actual cloud components
-- 
+- [Lucidscale](https://lucid.app/)
+  - Limit: very expensive for individual user ($2000/user/year)
