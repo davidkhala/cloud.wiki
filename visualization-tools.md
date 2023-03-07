@@ -2,3 +2,6 @@
   - Limit: drawings canvas only, no integration with actual cloud components
 - [Lucidscale](https://lucid.app/)
   - Limit: very expensive for individual user ($2000/user/year)
+- [Cloud Craft](https://www.cloudcraft.co/)
+  - Free edition available
+  - Limit: To enable feature of automatically render AWS accounts as diagrams, $490 per user/year
