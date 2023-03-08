@@ -18,5 +18,5 @@
   - Limit: $ 1,250/user/year
 - [Hyperglance](https://www.hyperglance.com/features/automatic-cloud-diagram/)
   - Limit: $ 1,458/month for 1000 resources, unlimited users
-- [Kumolus](https://docs.cloudbolt.io/articles/#!version-9-4-2/provisioning)
-  - 
+- [Cloud Bolt](https://www.cloudbolt.io/)
+  - Limit: Enterprise complexity and cost 
