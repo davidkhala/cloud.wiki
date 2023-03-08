@@ -11,3 +11,6 @@
   - [x] The best
   - Limit: No OCI support. Only AWS/Azure/GCP
 - Fugue
+  - Limit: You cannot reuse existing service account and key. Fugue mandates you to create a new dedicated one
+- [Cloudviz](https://cloudviz.io/)
+- 
