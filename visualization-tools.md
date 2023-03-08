@@ -8,10 +8,10 @@
   - Limit 1: To enable feature of automatically render AWS accounts as diagrams, $490 per user/year
   - Limit 2: AWS only
 - [Hava](https://www.hava.io/)
-  - [x] The best
-  - Limit: No OCI support. Only AWS/Azure/GCP
-- Fugue
+- [Fugue](https://www.fugue.co/infrastructure-visualizer)
   - Comprehensive Compliance scanning support
+  - [x] The best
   - Limit: You cannot reuse existing service account and key. Fugue mandates you to create a new dedicated one
+  - Limit: No OCI support. Only AWS/Azure/GCP
 - [Cloudviz](https://cloudviz.io/)
 - 
