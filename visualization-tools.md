@@ -12,6 +12,7 @@
   - Comprehensive Compliance scanning support
   - [x] The best
   - Limit: You cannot reuse existing service account and key. Fugue mandates you to create a new dedicated one
-  - Limit: No OCI support. Only AWS/Azure/GCP
 - [Cloudviz](https://cloudviz.io/)
-- 
+  - Limit: AWS only
+- [Cloudockit](https://www.cloudockit.com/)
+  - 
