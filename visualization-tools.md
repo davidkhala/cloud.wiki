@@ -5,7 +5,7 @@
   - Limit: very expensive for individual user ($2000/user/year)
 - [Cloud Craft](https://www.cloudcraft.co/)
   - Free edition available
-  - Limit 1: To enable feature of automatically render AWS accounts as diagrams, $490 per user/year
+  - Limit 1: To enable feature of automatically render AWS accounts as diagrams, $490/user/year
   - Limit 2: AWS only
 - [Hava](https://www.hava.io/)
 - [Fugue](https://www.fugue.co/infrastructure-visualizer)
@@ -15,4 +15,8 @@
 - [Cloudviz](https://cloudviz.io/)
   - Limit: AWS only
 - [Cloudockit](https://www.cloudockit.com/)
+  - Limit: $ 1,250/user/year
+- [Hyperglance](https://www.hyperglance.com/features/automatic-cloud-diagram/)
+  - Limit: $ 1,458/month for 1000 resources, unlimited users
+- [Kumolus](https://docs.cloudbolt.io/articles/#!version-9-4-2/provisioning)
   - 
