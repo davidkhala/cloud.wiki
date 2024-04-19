@@ -11,3 +11,4 @@ Namespace==bucket
 [source](https://github.com/s3tools/s3cmd)
 [release](https://s3tools.org/download)
 
+[S3Express for windows] is not free
