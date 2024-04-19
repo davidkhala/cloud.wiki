@@ -1,5 +1,7 @@
 # on-prem vendor
-[hitachi Vantara](https://www.hitachivantara.com/en-us/products/storage-platforms/object-storage)
+## [hitachi Vantara](https://www.hitachivantara.com/en-us/products/storage-platforms/object-storage)
+Namespace==bucket
+
 
 [MinIO](https://min.io/)
 # Client
