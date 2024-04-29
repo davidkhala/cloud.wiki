@@ -2,8 +2,12 @@
 ## [hitachi Vantara](https://www.hitachivantara.com/en-us/products/storage-platforms/object-storage)
 Namespace==bucket
 
+Multipart upload
+- each part unit down to 1 MB, up to 5GB
+- Total size up to 5 TB
 
-[MinIO](https://min.io/)
+
+## [MinIO](https://min.io/)
 # Client
 ## [S3 browser](https://s3browser.com/)
 
