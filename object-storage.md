@@ -1,6 +1,8 @@
 # on-prem vendor
 ## Hitachi 
+Hitachi Vantara is a global data storage and analytics **company**
 
+Hitachi Content Platform (HCP) is a storage system project from Hitachi Vantara.
 
 ## [MinIO](https://min.io/)
 # Client
