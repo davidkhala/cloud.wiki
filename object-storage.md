@@ -5,7 +5,11 @@ Hitachi Vantara is a global data storage and analytics **company**
 Hitachi Content Platform (HCP) is a storage system project from Hitachi Vantara.
 
 ## [MinIO](https://min.io/)
+Install
 - [Centos](https://github.com/davidkhala/centos-collection/blob/main/apps/minio.sh)
+
+Refs
+- [s3-api-compatibility.html](https://min.io/docs/minio/linux/reference/s3-api-compatibility.html)
 # Client
 ## [S3 browser](https://s3browser.com/)
 
