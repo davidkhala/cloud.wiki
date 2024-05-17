@@ -18,3 +18,7 @@ Refs
 [release](https://s3tools.org/download)
 
 [S3Express for windows](https://www.s3express.com/buy.htm) is not free: $99.95 for windows desktop
+
+# Niche cloud vendor
+- https://www.idrive.com/s3-storage-e2/
+  - rclone sponsor
