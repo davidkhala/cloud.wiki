@@ -11,4 +11,4 @@
 
 # links
 - [pulumi setup](https://github.com/davidkhala/devops/tree/main/pulumi)
-- [pulumi stack (private)](https://github.com/davidkhala/pulumi-stacks)
+- [My pulumi stacks (private)](https://github.com/davidkhala/pulumi-stacks)
