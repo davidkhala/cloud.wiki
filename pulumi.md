@@ -1,4 +1,5 @@
-[pulumi, terraform对比](https://juejin.cn/post/7018373444928536584)
+
+[pulumi and its competitors](https://www.pulumi.com/docs/concepts/vs/)
 
 # Project
 - There is no project level common config entries, but stack level. To set reusable config entries, see field `template` in project yaml file. 
