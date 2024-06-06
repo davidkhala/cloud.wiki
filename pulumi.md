@@ -8,3 +8,7 @@
 # Docs
 - [Registry Docs](https://www.pulumi.com/registry/packages/oci/api-docs/)
 - [Pulumi.yaml: The Project File](https://www.pulumi.com/docs/reference/pulumi-yaml/)
+
+# links
+- [pulumi setup](https://github.com/davidkhala/devops/tree/main/pulumi)
+- [pulumi stack (private)](https://github.com/davidkhala/pulumi-stacks)
