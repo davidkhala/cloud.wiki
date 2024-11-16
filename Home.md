@@ -1,7 +1,4 @@
-Welcome to the cloud wiki!
+Welcome to the Cloud wiki!
 
-
-Cloud service provider commonly divide services into the **data plane** and the **control plane**
-- data plane is responsible for delivering real-time service 
-- control planes are used to configure the environment.
+> Thomas Watson(IBM) 在20世纪40年代论断：全球只能有大约5家计算机公司（计算能力提供商）
 
